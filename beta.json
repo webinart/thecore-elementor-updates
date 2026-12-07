@@ -1,14 +1,14 @@
 {
   "theme": "thecoreelementor",
   "channel": "beta",
-  "version": "1.0.11-beta.145",
-  "package": "https://github.com/webinart/thecore-elementor-updates/releases/download/theme-beta-v1.0.11-beta.145/thecoreelementor-1.0.11-beta.145-beta.zip",
-  "details_url": "https://github.com/webinart/thecore-elementor-updates/releases/tag/theme-beta-v1.0.11-beta.145",
+  "version": "1.0.11-beta.146",
+  "package": "https://github.com/webinart/thecore-elementor-updates/releases/download/theme-beta-v1.0.11-beta.146/thecoreelementor-1.0.11-beta.146-beta.zip",
+  "details_url": "https://github.com/webinart/thecore-elementor-updates/releases/tag/theme-beta-v1.0.11-beta.146",
   "source_branch": "beta",
   "manifest_url": "https://raw.githubusercontent.com/webinart/thecore-elementor-updates/theme-updates/beta.json",
   "requires_php": "8.0",
   "requires_wp": "",
   "tested": "7.0",
-  "sha256": "b345638d28518adea578b14b2901067b883440c31731584ed188d0d8539aab04",
-  "published_at": "2026-12-06T15:16:55Z"
+  "sha256": "edb8826a5d84cf82f9b95d4034245ceafbd4b3e8c7d7bade7f0db5763271f54f",
+  "published_at": "2026-12-07T09:37:58Z"
 }
